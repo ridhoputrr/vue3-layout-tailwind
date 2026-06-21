@@ -1,38 +1,83 @@
-# praktikum-layout-vue
+# Vue Dashboard Layout
 
-This template should help get you started developing with Vue 3 in Vite.
+A modern and responsive dashboard layout built with Vue 3, Vue Router, and Tailwind CSS. This project demonstrates reusable layout architecture, responsive navigation, and scalable component-based development.
 
-## Recommended IDE Setup
+## Overview
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+The application implements a consistent user interface structure consisting of:
 
-## Recommended Browser Setup
+- Responsive Header
+- Responsive Sidebar Navigation
+- Reusable Layout Wrapper
+- Dynamic Routing with Vue Router
+- Dashboard and Content Pages
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+The architecture is designed to support future expansion by allowing new pages to inherit the same layout without duplicating code.
 
-## Customize configuration
+## Features
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- Responsive Design
+- Component-Based Architecture
+- Reusable Layout System
+- Client-Side Routing
+- Tailwind CSS Utility Styling
+- Mobile-Friendly Navigation
 
-## Project Setup
+## Technology Stack
 
-```sh
+- Vue 3
+- Vue Router
+- Tailwind CSS
+- Vite
+
+## Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+│   ├── Header.vue
+│   ├── Sidebar.vue
+│   └── Layout.vue
+├── views/
+│   ├── Home.vue
+│   ├── About.vue
+│   ├── Contact.vue
+│   └── Dashboard.vue
+├── router/
+│   └── index.js
+├── App.vue
+└── main.js
+```
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ridhoputrr/vue3-layout-tailwind.git
+```
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Start development server:
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+## Future Improvements
 
-```sh
-npm run build
-```
+- Authentication System
+- User Management Module
+- Analytics Dashboard
+- Dark Mode Support
+- API Integration
+
+## Author
+
+Ridho Putra Nasrullah
